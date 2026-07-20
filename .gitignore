@@ -1,0 +1,9 @@
+# Dev / build helpers (not needed to serve the static site)
+build.py
+verify.py
+gen_sitemap.py
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CA Shiva Tripathi logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0EA5A4"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#g)"/>
+  <path d="M32 12 L46 17 V31 C46 41 40 47 32 51 C24 47 18 41 18 31 V17 Z" fill="white" opacity="0.18"/>
+  <path d="M32 12 L46 17 V31 C46 41 40 47 32 51 C24 47 18 41 18 31 V17 Z" stroke="white" stroke-width="2.4" fill="none"/>
+  <text x="32" y="37" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="white" text-anchor="middle">S</text>
+  <text x="32" y="58" font-family="Arial, sans-serif" font-size="7" letter-spacing="1.5" fill="white" text-anchor="middle" opacity="0.85">CA</text>
+</svg>
